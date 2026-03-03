@@ -1,0 +1,124 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is the capital of France?",
+            "options": ["Paris", "London", "Berlin", "Madrid"],
+            "correct": 0
+        },
+        {
+            "id": 2,
+            "question": "Which planet is known as the Red Planet?",
+            "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+            "correct": 1
+        },
+        {
+            "id": 3,
+            "question": "What is the largest ocean on Earth?",
+            "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+            "correct": 2
+        },
+        {
+            "id": 4,
+            "question": "Who wrote Romeo and Juliet?",
+            "options": ["Mark Twain", "William Shakespeare", "Jane Austen", "Charles Dickens"],
+            "correct": 1
+        },
+        {
+            "id": 5,
+            "question": "What is the smallest prime number?",
+            "options": ["0", "1", "2", "3"],
+            "correct": 2
+        },
+        {
+            "id": 6,
+            "question": "Which element has the symbol 'Au'?",
+            "options": ["Silver", "Gold", "Aluminum", "Argon"],
+            "correct": 1
+        },
+        {
+            "id": 7,
+            "question": "What is the speed of light?",
+            "options": ["300,000 m/s", "150,000 m/s", "450,000 m/s", "200,000 m/s"],
+            "correct": 0
+        },
+        {
+            "id": 8,
+            "question": "How many continents are there?",
+            "options": ["5", "6", "7", "8"],
+            "correct": 2
+        },
+        {
+            "id": 9,
+            "question": "What is the chemical formula for water?",
+            "options": ["H2O2", "H2O", "H3O", "HO2"],
+            "correct": 1
+        },
+        {
+            "id": 10,
+            "question": "Which country is home to the Eiffel Tower?",
+            "options": ["Germany", "Italy", "France", "Spain"],
+            "correct": 2
+        },
+        {
+            "id": 11,
+            "question": "What year did World War II end?",
+            "options": ["1943", "1944", "1945", "1946"],
+            "correct": 2
+        },
+        {
+            "id": 12,
+            "question": "How many strings does a violin have?",
+            "options": ["4", "5", "6", "8"],
+            "correct": 0
+        },
+        {
+            "id": 13,
+            "question": "Who painted the Mona Lisa?",
+            "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
+            "correct": 1
+        },
+        {
+            "id": 14,
+            "question": "What is the capital of Japan?",
+            "options": ["Osaka", "Tokyo", "Kyoto", "Yokohama"],
+            "correct": 1
+        },
+        {
+            "id": 15,
+            "question": "How many sides does an octagon have?",
+            "options": ["6", "7", "8", "9"],
+            "correct": 2
+        },
+        {
+            "id": 16,
+            "question": "What is the largest mammal in the world?",
+            "options": ["Elephant", "Giraffe", "Blue Whale", "Hippopotamus"],
+            "correct": 2
+        },
+        {
+            "id": 17,
+            "question": "In which year did the Titanic sink?",
+            "options": ["1910", "1911", "1912", "1913"],
+            "correct": 2
+        },
+        {
+            "id": 18,
+            "question": "What is the most spoken language in the world?",
+            "options": ["Spanish", "Mandarin Chinese", "English", "Hindi"],
+            "correct": 1
+        },
+        {
+            "id": 19,
+            "question": "How many bones are in the adult human body?",
+            "options": ["186", "206", "226", "246"],
+            "correct": 1
+        },
+        {
+            "id": 20,
+            "question": "What is the currency of the United Kingdom?",
+            "options": ["Dollar", "Euro", "Pound Sterling", "Franc"],
+            "correct": 2
+        }
+    ]
+}
